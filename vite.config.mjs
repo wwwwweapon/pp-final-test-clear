@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/pp-final-test-clear/",
+  base: "./",
   root: ".",
   build: {
     outDir: "dist-game",
